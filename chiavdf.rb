@@ -6,11 +6,11 @@ class Chiavdf < Formula
   depends_on :macos
 
   if Hardware::CPU.arm?
-    url "https://github.com/Chia-Network/chiavdf/releases/download/1.2.6/chiavdf-darwin-arm64.zip"
-    sha256 "255db535adc1622f3068378c648a1f5d8d00bb6754fd5d29edecc39855e176f2"
+    url "https://github.com/Chia-Network/chiavdf/releases/download/1.2.7/chiavdf-darwin-arm64.zip"
+    sha256 "dd2089aebe13dd1f87f019cbaee608c5ade235903a2b78ce6b69c3110b4b0fa2"
   else
-    url "https://github.com/Chia-Network/chiavdf/releases/download/1.2.6/chiavdf-darwin-amd64.zip"
-    sha256 "73bc7b77e64ef889906cbc83fe18a1d6e4b59396e9e6fb1d4fe4117e49d3b663"
+    url "https://github.com/Chia-Network/chiavdf/releases/download/1.2.7/chiavdf-darwin-amd64.zip"
+    sha256 "aecbdd309705a5c3fd906e1303a2c39d22f82258790d76782df795b8e6bea8fa"
   end
 
   # Bundled binaries are Developer ID signed (Team JVJ6QQB8PJ) with hardened runtime, so
